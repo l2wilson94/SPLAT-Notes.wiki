@@ -70,13 +70,14 @@ These are all examples of valid section titles:<br>
 
 # Givens, etc
 
-# isa
+# `isa`
 
-# Writing your own givens, etc
+# Writing ULAM
 
 # Dollars
 _eg: $curatom_
 
-# ew
+# EventWindow
 _eg: ew.swap and other functions_
 
+# Other Sections
