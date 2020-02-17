@@ -73,7 +73,7 @@ These are all examples of valid section titles:<br>
 # Givens, etc
 
 # Global Default Characters
-_eg: @, _, ._
+_eg: @, ?, ._
 
 # `isa`
 
