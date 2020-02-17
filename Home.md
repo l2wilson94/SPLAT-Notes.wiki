@@ -5,7 +5,7 @@ Please feel free to edit/update/correct/add anything.
 _todo: What is SPLAT?_
 
 # Installation
-_todo: Improve this section_
+_todo: Improve this section: Review, test and write specific instructions for installation_
 
 I followed this [quick start script](https://github.com/striderssoftware/T2SplatCode/blob/e41d2af8c4cb4ed4f6da239d93863560cff5ef97/Docs/quickStartScript).<br>
 Some things didn't go smoothly, so I used these [notes](https://github.com/striderssoftware/T2SplatCode/blob/e41d2af8c4cb4ed4f6da239d93863560cff5ef97/Docs/notes.txt#L67) to help me through.
@@ -16,6 +16,12 @@ I copied and pasted the [MakeFile file](https://github.com/DaveAckley/SPLAT/blob
 I wrote my code in various `.splat` files, named after the main element you want to write in that file.<br>
 To try out my code, I write `make` in the terminal in this folder.<br>
 This also makes a `.mfz` file in my folder. I can run this file directly with the `mfzrun` command.
+
+# Comment
+Use `#` to write comments:
+```
+# This is a comment.
+```
 
 # Element
 Make a barebones element with `= element`.<br>
@@ -41,13 +47,36 @@ For example:
 \symmetries normal, flipx
 ```
 
-_todo: more info on keys_
+_todo: link to page with info on all keys and what they do ([reference](https://github.com/elenasa/ULAM/blob/22d6fe552265081fc0628ad0569a4c9c2aca37b4/share/perl/UlamGen.pm#L358))_
 
-# Diagram
-eg: `@_ -> @@`
+# Rules
+Rules specify how an element behaves.<br>
+Write all your rules inside rule blocks.<br>
+Make a rule block by making a section with "rule" somewhere in the name.<br>
+For example:
+```
+= element Sand
+\color #FC0
 
-# Givens, etc?
+== Rules
+# ...rule code goes here
+```
+A rules section name only needs "rule" somewhere in it.<br>
+This means your section name is quite flexible.<br>
+These are all examples of valid section titles:<br>
+`== Rules` `== Rule` `== Rule: Fall Down` `== My Amazing Rules`
 
-# ULAM
+# Diagram Syntax
 
-# Dollar Words
+# Givens, etc
+
+# isa
+
+# Writing your own givens, etc
+
+# Dollars
+_eg: $curatom_
+
+# ew
+_eg: ew.swap and other functions_
+
