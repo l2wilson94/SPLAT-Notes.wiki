@@ -59,8 +59,9 @@ For example:
 \color #FC0
 
 == Rules
+
   @ -> _
-  _.   @
+  _    @
 ```
 A rules section title only needs "rule" somewhere in it.<br>
 This means your section title is quite flexible.<br>
