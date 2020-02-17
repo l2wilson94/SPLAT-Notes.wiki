@@ -5,7 +5,8 @@ Please feel free to edit/update/correct/add anything.
 _todo: What is SPLAT?_
 
 # Installation
-_todo: Improve this section_<br>
+_todo: Improve this section_
+
 I followed this [quick start script](https://github.com/striderssoftware/T2SplatCode/blob/e41d2af8c4cb4ed4f6da239d93863560cff5ef97/Docs/quickStartScript).<br>
 Some things didn't go smoothly, so I used these [notes](https://github.com/striderssoftware/T2SplatCode/blob/e41d2af8c4cb4ed4f6da239d93863560cff5ef97/Docs/notes.txt#L67) to help me through.
 
@@ -22,19 +23,25 @@ It needs to have the same name as its file.<br>
 This is inside `Sand.splat`:
 ```
 = element Sand
-
 ```
 You can have more than one element in a file.<br>
 One element needs to be named the same as the file:
 ```
 = element Sand
-
 = element Water
-
 ```
 
-# Flags
-eg: `\color`
+# Keys
+You can give your element keys to specify some of its properties.<br>
+For example:
+```
+= element Sand
+\symbol S
+\color #FC0
+\symmetries normal, flipx
+```
+
+_todo: more info on keys_
 
 # Diagram
 eg: `@_ -> @@`
