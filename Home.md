@@ -17,9 +17,20 @@ To try out my code, I write `make` in the terminal in this folder.<br>
 This also makes a `.mfz` file in my folder. I can run this file directly with the `mfzrun` command.
 
 # Element
-Make a barebones element with `= element`:
+Make a barebones element with `= element`.<br>
+It needs to have the same name as its file.<br>
+This is inside `Sand.splat`:
 ```
 = element Sand
+
+```
+You can have more than one element in a file.<br>
+One element needs to be named the same as the file:
+```
+= element Sand
+
+= element Water
+
 ```
 
 # Flags
