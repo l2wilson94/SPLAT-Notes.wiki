@@ -13,12 +13,12 @@ Some things didn't go smoothly, so I used these [notes](https://github.com/strid
 # File Structure
 I made a new folder in `SPLAT/demos` named whatever I want.<br>
 I copied and pasted the [MakeFile file](https://github.com/DaveAckley/SPLAT/blob/develop/demos/FB/Makefile) from another demo into my folder.<br>
-I wrote my code in various `.splat` files, named after the main element you want to write in that file.<br>
+I wrote my code in various `.splat` files, named after the main element in each file.<br>
 To try out my code, I write `make` in the terminal in this folder.<br>
-This also makes a `.mfz` file in my folder. I can run this file directly with the `mfzrun` command.
+This also makes a `.mfz` file in my folder. I can run this file directly with the `mfzrun` command if MFM is installed.
 
 # Comment
-Use `#` to write comments:
+Use `#` to write line comments:
 ```
 # This is a comment.
 ```
@@ -51,24 +51,28 @@ _todo: link to page with info on all keys and what they do ([reference](https://
 
 # Rules
 Rules specify how an element behaves.<br>
-Write all your rules inside rule blocks.<br>
-Make a rule block by making a section with "rule" somewhere in the name.<br>
+Write them inside rules sections.<br>
+Make a rules section by writing a section title with "rule" somewhere in it.<br>
 For example:
 ```
 = element Sand
 \color #FC0
 
 == Rules
-# ...rule code goes here
+  @ -> _
+  _.   @
 ```
-A rules section name only needs "rule" somewhere in it.<br>
-This means your section name is quite flexible.<br>
+A rules section title only needs "rule" somewhere in it.<br>
+This means your section title is quite flexible.<br>
 These are all examples of valid section titles:<br>
 `== Rules` `== Rule` `== Rule: Fall Down` `== My Amazing Rules`
 
 # Diagram Syntax
 
 # Givens, etc
+
+# Global Default Characters
+_eg: @, _, ._
 
 # `isa`
 
