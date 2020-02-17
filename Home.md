@@ -1,4 +1,3 @@
-# SPLAT Notes
 My personal notes and docs for the SPLAT language.<br>
 Please feel free to edit/update/correct/add anything.
 
