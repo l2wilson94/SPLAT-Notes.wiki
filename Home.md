@@ -37,7 +37,7 @@ One element needs to be named the same as the file:
 = element Water
 ```
 
-# Keys
+# Class Keys
 You can give your element keys to specify some of its properties.<br>
 For example:
 ```
@@ -47,7 +47,7 @@ For example:
 \symmetries normal, flipx
 ```
 
-_todo: link to page with info on all keys and what they do ([reference](https://github.com/elenasa/ULAM/blob/22d6fe552265081fc0628ad0569a4c9c2aca37b4/share/perl/UlamGen.pm#L358))_
+Here is a [list of all class keys](Class-Keys).
 
 # Rules
 Rules specify how an element behaves.<br>
