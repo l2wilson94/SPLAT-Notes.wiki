@@ -14,17 +14,9 @@ In this tutorial, you will use Git, Make, G++ and CPANMinus.<br>
 You can install them with this command:<br>
 `sudo apt install git make g++ cpanminus`
 
-You need certain libraries to be able to make MFM.<br>
+You need certain libraries.<br>
 Install them with this command:<br>
-`sudo apt install libsdl-image1.2-dev libsdl-ttf2.0-dev`
-
-You need a library to be able to open MFM projects.<br>
-You can install it with this command:<br>
-`sudo apt install libcrypt-openssl-rsa-perl`
-
-You need a library to be able to use ULAM.<br>
-You can install it with this command:<br>
-`sudo apt install libcapture-tiny-perl`
+`sudo apt install libsdl-image1.2-dev libsdl-ttf2.0-dev libcrypt-openssl-rsa-perl libcapture-tiny-perl`
 
 You also need certain Perl modules to be able to make and use SPLAT.<br>
 You can install it with this command:<br>
