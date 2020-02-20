@@ -1,5 +1,3 @@
-Warning: This page is under construction.
-
 To use SPLAT, you need to install three things: MFM, ULAM and SPLAT.<br>
 * MFM is an engine that simulates your elements.<br>
 * ULAM is a language that defines how your elements behave in MFM.<br>
