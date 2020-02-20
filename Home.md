@@ -47,7 +47,7 @@ For example:
 \symmetries normal, flipx
 ```
 
-Here is a [list of all class keys](Class-Keys).
+Here is a [list of all class keys](Class-Keys) (work-in-progress).
 
 # Rules
 Rules specify how an element behaves.<br>
