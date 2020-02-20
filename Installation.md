@@ -49,8 +49,6 @@ Clone SPLAT from Github:<br>
 
 Go into the SPLAT folder and enter these commands:<br>
 `perl Makefile.PL`<br>
-`###make###`<br>
-`###make test###`<br>
 `sudo make install`
 
 # Getting Started
