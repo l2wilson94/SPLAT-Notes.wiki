@@ -21,6 +21,18 @@ The letters that are shown on the element.<br>
 `\symbol Sa`<br>
 `\symbol S1`<br>
 
+# Symmetries
+The translations that will be randomly applied to the element's rules.<br>
+**Format:** A list of symmetries, separated by `,` or `;` or whitespace.<br>
+**Default:** normal<br>
+
+**Examples**<br>
+`\symmetries all`<br>
+`\symmetries normal, flipx`<br>
+`\symmetries 0, 4`
+
+_TODO: Link to page containing info on all symmetries_
+
 # Other Class Keys
 _TODO: add other class keys ([reference](https://github.com/elenasa/ULAM/blob/22d6fe552265081fc0628ad0569a4c9c2aca37b4/share/perl/UlamGen.pm#L358))_
 
