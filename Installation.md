@@ -27,7 +27,7 @@ You need to keep all your installations together in one folder.<br>
 So choose a folder, or make a new one.
 
 # MFM
-Open the terminal in your Projects folder.<br>
+Open the terminal in your installations folder.<br>
 Clone MFM from Github:<br>
 `git clone https://github.com/DaveAckley/MFM.git`
 
