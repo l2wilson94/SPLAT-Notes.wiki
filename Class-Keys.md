@@ -31,7 +31,7 @@ The translations that will be randomly applied to the element's rules.<br>
 `\symmetries normal, flipx`<br>
 `\symmetries 0, 4`
 
-_TODO: Link to page containing info on all symmetries_
+Here is a [list of all symmetries](Symmetries).
 
 # Other Class Keys
 _TODO: add other class keys ([reference](https://github.com/elenasa/ULAM/blob/22d6fe552265081fc0628ad0569a4c9c2aca37b4/share/perl/UlamGen.pm#L358))_
