@@ -11,6 +11,16 @@ The color of the element.<br>
 `\color #00F` (blue)<br>
 `\color #FFC0CB` (pink)
 
+# Symbol
+The letters that are shown on the element.<br>
+**Format:** One or two letters. Or a letter then a number.<br>
+**Default:** The first two letters of the element's name.
+
+**Examples**
+`\symbol S`<br>
+`\symbol Sa`<br>
+`\symbol S1`<br>
+
 # Other Class Keys
 _TODO: add other class keys ([reference](https://github.com/elenasa/ULAM/blob/22d6fe552265081fc0628ad0569a4c9c2aca37b4/share/perl/UlamGen.pm#L358))_
 
