@@ -5,7 +5,7 @@ Please feel free to edit/update/correct/add anything.
 _todo: What is SPLAT?_
 
 # Installation
-Follow this (installation tutorial)[Installation].
+Follow this [installation tutorial](Installation).
 
 # File Structure
 Make a new folder in `SPLAT/demos` for your project named whatever you want.<br>
