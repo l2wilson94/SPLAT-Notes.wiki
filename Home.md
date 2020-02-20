@@ -5,10 +5,7 @@ Please feel free to edit/update/correct/add anything.
 _todo: What is SPLAT?_
 
 # Installation
-_todo: Improve this section: Review, test and write specific instructions for installation_
-
-I followed this [quick start script](https://github.com/striderssoftware/T2SplatCode/blob/e41d2af8c4cb4ed4f6da239d93863560cff5ef97/Docs/quickStartScript).<br>
-Some things didn't go smoothly, so I used these [notes](https://github.com/striderssoftware/T2SplatCode/blob/e41d2af8c4cb4ed4f6da239d93863560cff5ef97/Docs/notes.txt#L67) to help me through.
+Follow this (installation tutorial)[Installation].
 
 # File Structure
 Make a new folder in `SPLAT/demos` for your project named whatever you want.<br>
