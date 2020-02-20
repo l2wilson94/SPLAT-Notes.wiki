@@ -16,7 +16,7 @@ The letters that are shown on the element.<br>
 **Format:** One or two letters. Or a letter then a number.<br>
 **Default:** The first two letters of the element's name.
 
-**Examples**
+**Examples**<br>
 `\symbol S`<br>
 `\symbol Sa`<br>
 `\symbol S1`<br>
