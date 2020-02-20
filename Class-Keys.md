@@ -24,7 +24,7 @@ The letters that are shown on the element.<br>
 # Symmetries
 The translations that will be randomly applied to the element's rules.<br>
 **Format:** A list of symmetries, separated by `,` or `;` or whitespace.<br>
-**Default:** normal<br>
+**Default:** `normal`<br>
 
 **Examples**<br>
 `\symmetries all`<br>
