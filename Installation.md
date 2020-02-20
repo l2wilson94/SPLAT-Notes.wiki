@@ -18,9 +18,9 @@ You can install them with this command:<br>
 You can install them with this command:<br>
 `sudo apt install libsdl-image1.2-dev libsdl-ttf2.0-dev libcrypt-openssl-rsa-perl libcapture-tiny-perl`
 
-**You also need certain Perl modules.**<br>
-You can install them with this command:<br>
-`sudo cpanm ###File::ShareDir::Install### File::ShareDir`
+**You also need a certain Perl module.**<br>
+You can install it with this command:<br>
+`sudo cpanm File::ShareDir`
 
 # Preparation
 You need to keep all your installations together in one folder.<br>
