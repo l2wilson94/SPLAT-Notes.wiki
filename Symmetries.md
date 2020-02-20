@@ -1,6 +1,6 @@
 _TODO: Symmetries intro_
 
-# Groups
+# Symmetry Groups
 |Group|Symmetries|
 |--|--|
 |all|todo: symmetries|
@@ -9,11 +9,11 @@ _TODO: Symmetries intro_
 # Named Symmetries
 |Name|Translation|
 |--|--|
-|normal|todo: translation|
-|none|todo: translation|
-|flipx|todo: translation|
-|flipy|todo: translation|
-|flipxy|todo: translation|
+|normal|`(x, y)`|
+|none|`(x, y)`|
+|flipx|`(-x, y)`|
+|flipy|`(x, -y)`|
+|flipxy|`(-x, -y)`|
 
 # Rotation Symmetries
 |Rotation|Translation|
