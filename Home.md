@@ -15,7 +15,7 @@ Make a new folder in `SPLAT/demos` for your project named whatever you want.<br>
 Copy and paste the [MakeFile file](https://github.com/DaveAckley/SPLAT/blob/develop/demos/FB/Makefile) from another demo into your folder.<br>
 Write your code in various `.splat` files, named after the main element in each file.<br>
 To try out your code, write `make` in the terminal in your folder.<br>
-This also makes a `.mfz` file in my folder. You can run this file directly with the `mfzrun` script that you can find in `MFM/bin`. For example: `./MFM/bin/mfzrun Sand.mfz`
+This also makes a `.mfz` file in your folder. You can run this file directly with the `mfzrun` script that you can find in `MFM/bin`. For example: `./MFM/bin/mfzrun Sand.mfz`
 
 # Comment
 Use `#` to write line comments:
