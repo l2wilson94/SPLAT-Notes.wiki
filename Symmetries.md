@@ -18,14 +18,14 @@ _TODO: Symmetries intro_
 # Rotation Symmetries
 |Rotation|Translation|
 |--|--|
-|0L|todo: translation|
-|90L|todo: translation|
-|180L|todo: translation|
-|270L|todo: translation|
-|0R|todo: translation|
-|90R|todo: translation|
-|180R|todo: translation|
-|270R|todo: translation|
+|0L|`(x, y)`|
+|90L|`(-y, x)`|
+|180L|`(-x, -y)`|
+|270L|`(y, -x)`|
+|0R|`(x, -y)`|
+|90R|`(y, x)`|
+|180R|`(-x, y)`|
+|270R|`(-y, -x)`|
 
 # Numbered Symmetries
 |Number|Translation|
