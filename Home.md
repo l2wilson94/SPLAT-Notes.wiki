@@ -11,11 +11,11 @@ I followed this [quick start script](https://github.com/striderssoftware/T2Splat
 Some things didn't go smoothly, so I used these [notes](https://github.com/striderssoftware/T2SplatCode/blob/e41d2af8c4cb4ed4f6da239d93863560cff5ef97/Docs/notes.txt#L67) to help me through.
 
 # File Structure
-I made a new folder in `SPLAT/demos` named whatever I want.<br>
-I copied and pasted the [MakeFile file](https://github.com/DaveAckley/SPLAT/blob/develop/demos/FB/Makefile) from another demo into my folder.<br>
-I wrote my code in various `.splat` files, named after the main element in each file.<br>
-To try out my code, I write `make` in the terminal in this folder.<br>
-This also makes a `.mfz` file in my folder. I can run this file directly with the `mfzrun` command if MFM is installed.
+Make a new folder in `SPLAT/demos` for your project named whatever you want.<br>
+Copy and paste the [MakeFile file](https://github.com/DaveAckley/SPLAT/blob/develop/demos/FB/Makefile) from another demo into your folder.<br>
+Write your code in various `.splat` files, named after the main element in each file.<br>
+To try out your code, write `make` in the terminal in your folder.<br>
+This also makes a `.mfz` file in my folder. You can run this file directly with the `mfzrun` command if MFM is installed.
 
 # Comment
 Use `#` to write line comments:
