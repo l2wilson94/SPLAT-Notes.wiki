@@ -1,4 +1,4 @@
-These commands may or may not install SPLAT and load the ForkBomb demo. It takes a long time.<br>
+These commands may or may not install SPLAT and load the ForkBomb demo.<br>
 If it doesn't work, follow the detailed [installation instructions](Installation) instead.
 ```
 # Requirements
