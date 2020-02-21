@@ -5,7 +5,8 @@ Please feel free to edit/update/correct/add anything.
 _todo: What is SPLAT?_
 
 # Installation
-Follow this [installation tutorial](Installation).
+I recommend that you follow this [installation tutorial](Installation).<br>
+Alternatively, you could try using a [quick-install script](https://github.com/l2wilson94/SPLAT-Notes/blob/master/QuickInstall.sh) (not recommended).
 
 # File Structure
 Make a new folder in `SPLAT/demos` for your project named whatever you want.<br>
