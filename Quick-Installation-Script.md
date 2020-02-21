@@ -1,5 +1,4 @@
-Copying and pasting this into your terminal may or may not install SPLAT and load the ForkBomb demo.<br>
-It takes a very long time.<br>
+Copying and pasting this into your terminal may or may not install SPLAT and load the ForkBomb demo. It takes a long time.<br>
 If it doesn't work, follow the detailed [installation instructions](Installation) instead.
 ```
 $(
