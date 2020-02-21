@@ -24,26 +24,19 @@ You can install it with this command:<br>
 You need to keep all your installations together in one folder.<br>
 So choose a folder, or make a new one.
 
-# MFM
+# Downloading
 Open the terminal in your installations folder.<br>
-Clone MFM from Github:<br>
-`git clone https://github.com/DaveAckley/MFM.git`
+Enter these commands to clone the three repositories:<br>
+`git clone https://github.com/DaveAckley/MFM.git`<br>
+`git clone https://github.com/DaveAckley/ULAM.git`<br>
+`git clone https://github.com/DaveAckley/SPLAT.git`
 
+# Making
 Go into the MFM folder and use this command:<br>
 `make`
 
-# ULAM
-Open the terminal in your installations folder.<br>
-Clone ULAM from Github:<br>
-`git clone https://github.com/DaveAckley/ULAM.git`
-
 Go into the ULAM folder and use this command:<br>
 `make`
-
-# SPLAT
-Open the terminal in your installations folder.<br>
-Clone SPLAT from Github:<br>
-`git clone https://github.com/DaveAckley/SPLAT.git`
 
 Go into the SPLAT folder and enter these commands:<br>
 `perl Makefile.PL`<br>
