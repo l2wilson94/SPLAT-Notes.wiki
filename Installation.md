@@ -32,10 +32,10 @@ Enter these commands to clone the three repositories:<br>
 `git clone https://github.com/DaveAckley/SPLAT.git`
 
 # Making
-Go into the MFM folder and use this command:<br>
+Go into the MFM folder and enter this command:<br>
 `make`
 
-Go into the ULAM folder and use this command:<br>
+Go into the ULAM folder and enter this command:<br>
 `make`
 
 Go into the SPLAT folder and enter these commands:<br>
@@ -49,7 +49,7 @@ Enter the following commands to generate a key:<br>
 `` ./MFM/bin/mfzmake default `whoami` ``
 
 To test out SPLAT, navigate into one of its demo folders, such as `SPLAT/demos/FB`.<br>
-Then, use this command to compile and run the demo:<br>
+Then, enter this command to compile and run the demo:<br>
 `make`
 
 If you have any issues, please feel free to ask for help on the [T2Tile Gitter](https://gitter.im/t2tile/).<br>
