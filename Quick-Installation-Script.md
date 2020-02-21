@@ -1,7 +1,7 @@
 Copying and pasting this into your terminal might install SPLAT and load the ForkBomb demo.<br>
 If not, follow the detailed [installation instructions](Installation).
 ```
-$ (
+$(
 
 # Requirements
 sudo apt install git make g++ cpanminus
