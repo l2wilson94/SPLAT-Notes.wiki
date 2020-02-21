@@ -1,4 +1,5 @@
-This might work. If not, follow the detailed [installation instructions](Installation).
+Copying and pasting this into your terminal might install SPLAT and load the ForkBomb demo.<br>
+If not, follow the detailed [installation instructions](Installation).
 ```
 $ (
 
@@ -33,6 +34,10 @@ cd ..
 # Keygen
 ./MFM/bin/mfzmake keygen `whoami`
 ./MFM/bin/mfzmake default `whoami`
+
+# Demo
+cd SPLAT/demos/FB
+make
 
 )
 ```
