@@ -1,8 +1,6 @@
-Copying and pasting this into your terminal may or may not install SPLAT and load the ForkBomb demo. It takes a long time.<br>
+These commands may or may not install SPLAT and load the ForkBomb demo. It takes a long time.<br>
 If it doesn't work, follow the detailed [installation instructions](Installation) instead.
 ```
-$(
-
 # Requirements
 sudo apt-get install git make g++ cpanminus -y
 sudo apt-get install libsdl-image1.2-dev libsdl-ttf2.0-dev libcrypt-openssl-rsa-perl libcapture-tiny-perl -y
@@ -38,6 +36,4 @@ cd ..
 # Demo
 cd SPLAT/demos/FB
 make
-
-)
 ```
