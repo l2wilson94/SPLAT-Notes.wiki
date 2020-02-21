@@ -4,8 +4,8 @@ If not, follow the detailed [installation instructions](Installation).
 $(
 
 # Requirements
-sudo apt-get install git make g++ cpanminus
-sudo apt-get install libsdl-image1.2-dev libsdl-ttf2.0-dev libcrypt-openssl-rsa-perl libcapture-tiny-perl
+sudo apt-get install git make g++ cpanminus -y
+sudo apt-get install libsdl-image1.2-dev libsdl-ttf2.0-dev libcrypt-openssl-rsa-perl libcapture-tiny-perl -y
 sudo cpanm File::ShareDir
 
 # Files
