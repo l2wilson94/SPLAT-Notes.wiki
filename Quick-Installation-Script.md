@@ -1,4 +1,4 @@
-Copying and pasting this into your terminal might install SPLAT and load the ForkBomb demo.<br>
+Copying and pasting this into your terminal may or may not install SPLAT and load the ForkBomb demo.<br>
 If not, follow the detailed [installation instructions](Installation).
 ```
 $(
