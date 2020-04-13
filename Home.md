@@ -65,6 +65,8 @@ This means your section title is quite flexible.<br>
 These are all examples of valid section titles:<br>
 `== Rules` `== Rule` `== Rule: Fall Down` `== My Amazing Rules`
 
+
+_TODO: following sections_
 # Diagram Syntax
 
 # Givens, etc
