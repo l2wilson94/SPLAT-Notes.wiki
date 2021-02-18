@@ -1,8 +1,8 @@
 # VOTE
 ```
-a boolean statement ,Ulam code block, return value
+a boolean statement, Ulam code block, return value
 
-A boolenan statement:
+A boolean statement:
 vote x isa Wall
 
 a Ulam code block:
