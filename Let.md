@@ -1,4 +1,4 @@
-# LET
+
 ```
 Declare a composite typed variable for use in a rule
 
