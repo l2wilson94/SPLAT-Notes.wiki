@@ -1,4 +1,4 @@
-# VOTE
+
 ```
 a boolean statement, Ulam code block, return value
 
